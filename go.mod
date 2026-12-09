@@ -5,9 +5,9 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.27
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
+	github.com/aws/aws-sdk-go-v2 v1.49.1
+	github.com/aws/aws-sdk-go-v2/config v1.33.28
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.2
 	github.com/fatih/color v1.19.0
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/go-logr/logr v1.4.4
